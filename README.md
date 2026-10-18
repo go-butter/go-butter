@@ -11,7 +11,7 @@
 
 ## 🎓 Education
 
-- B.S. in Artificial Intelligence, School of AI Convergence, Sungshin Women's University (2025 - PRESENT)
+- B.S. in Artificial Intelligence, School of AI Convergence, Sungshin Women's University (2025 - Present)
 
 ## 🔭 Projects
 
