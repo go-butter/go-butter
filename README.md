@@ -27,7 +27,7 @@
 
 ## ⚡ Community Activities
 
-- 교내 IT 동아리 기획부 팀장
+- ToI 개발팀장 (2026 - Present) / 前 기획팀장 (2025~2026)
 - IoT·AI 트랙 스터디 총괄 운영
 ## 📫 Contacts
 
